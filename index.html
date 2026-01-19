@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanLeaf Café</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-main">UrbanLeaf</span>
+        <span class="logo-sub">CAFE concept</span>
+      </div>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#visit" class="nav-link">Visit Us</a>
+        <a href="#book" class="nav-link">Book a Table</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-buttons">
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+        <a href="#book" class="btn btn-primary">Book a Table</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-tag">PREMIUM COFFEE EXPERIENCE</span>
+        <h1 class="hero-title">A Fresh Café Experience in the Heart of the City</h1>
+        <p class="hero-description">UrbanLeaf Café is a fictional local business created to demonstrate how cafés and restaurants can present menus, locations, and reservations through a modern website.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">View Menu →</a>
+          <a href="#book" class="btn btn-dark">Book a Table</a>
+        </div>
+      </div>
+      <div class="hero-graphics">
+        <div class="shape shape-green"></div>
+        <div class="shape shape-blue"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <div class="menu-container">
+      <div class="menu-card">
+        <div class="menu-card-content">
+          <h3 class="menu-item-title">Grilled Sandwich</h3>
+          <p class="menu-item-desc">Sample description for toasted delights</p>
+        </div>
+        <span class="menu-tag">Sample</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit-section">
+    <div class="visit-container">
+      <div class="visit-content">
+        <h2 class="section-title">Visit UrbanLeaf Café</h2>
+        <p class="visit-description">This section demonstrates how location details, maps, and business hours can be presented for a local café website.</p>
+        
+        <div class="visit-info">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="info-text">
+              <h4>Address</h4>
+              <p>123 Green Street, City Center (Sample Address)</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12,6 12,12 16,14"></polyline>
+              </svg>
+            </div>
+            <div class="info-text">
+              <h4>Opening Hours</h4>
+              <p>Open Daily: 8:00 AM - 10:00 PM (Sample Hours)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="map-container">
+        <div class="map-placeholder">
+          <div class="map-pin">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#4ADE80">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3" fill="#1a1a2e"></circle>
+            </svg>
+          </div>
+          <p>Map Placeholder (Interactive)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="booking-section">
+    <div class="booking-container">
+      <div class="booking-content">
+        <h2 class="section-title">Reserve a Table<br><span class="demo-tag">(Demo)</span></h2>
+        <p class="booking-description">This booking form is included as part of a concept project to demonstrate user flow and layout for local business websites.</p>
+        
+        <div class="feedback-card">
+          <h4>Sample Feedback</h4>
+          <p>"A sample review showing how customer feedback is displayed on a café website."</p>
+          <div class="feedback-author">
+            <div class="author-avatar"></div>
+            <span>Sample Guest</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="booking-form-container">
+        <form class="booking-form" id="bookingForm">
+          <div class="form-group">
+            <label for="fullname">Fullname</label>
+            <input type="text" id="fullname" placeholder="John Doe">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" placeholder="+1...">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="text" id="date" placeholder="mm/dd/yyyy">
+            </div>
+            <div class="form-group">
+              <label for="time">Time</label>
+              <input type="text" id="time" placeholder="--:-- --">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="guests">Number of Guests</label>
+            <select id="guests">
+              <option value="2">2 People</option>
+              <option value="3">3 People</option>
+              <option value="4">4 People</option>
+              <option value="5">5 People</option>
+              <option value="6">6+ People</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Submit Booking Request (Demo)</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+      <h2 class="section-title-center">Get in Touch</h2>
+      <p class="contact-description">This contact section is part of a demonstration website for UrbanLeaf Café concept.</p>
+      
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <span>+00 000 0000</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <span>hello@urbanleafcafe.demo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-main">UrbanLeaf Café</span>
+          </div>
+          <p class="footer-brand-desc">UrbanLeaf Café is a fictional business created for demonstration purposes, showcasing modern web design for local hospitality.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="#home">Our Menu</a>
+            <a href="#book">Reservations</a>
+            <a href="#visit">Our Location</a>
+            <a href="#contact">Contact Us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Project Info</h4>
+            <a href="#">About Project</a>
+            <a href="#">UI Descriptions</a>
+            <a href="#">Local Business UI</a>
+            <a href="#">Portfolio Note</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>This website is a concept project created by Diraah. UrbanLeaf Café, its location, menu items, testimonials, and booking system are fictional and used strictly for portfolio demonstration purposes.</p>
+        <p>© 2024 UrbanLeaf Café (Concept) - Designed by Diraah - Built for Portfolio Demo</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
